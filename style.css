@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: burlywood;
+    margin-top: 50px;
+}
+
+.container{
+    background-color: aliceblue;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+h1{
+    font-size: 50px;
+}
+ button{
+    padding:10px 15px;
+    margin: 5px;
+    font-size: 18px;
+    cursor: pointer;
+ }
